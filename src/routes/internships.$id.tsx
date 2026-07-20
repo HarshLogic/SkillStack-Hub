@@ -51,7 +51,7 @@ function DetailPage() {
                 <h1 className="text-3xl font-extrabold tracking-tight">{it.role}</h1>
                 <p className="mt-1 text-muted-foreground">{it.company} · {it.location}{it.remote ? " · Remote friendly" : ""}</p>
                 <div className="mt-4 flex flex-wrap gap-2">
-                  {it.skills.map((s) => (
+                  {it.skills.map((s: string) => (
                     <span key={s} className="rounded-md bg-secondary px-2.5 py-1 text-xs font-medium text-muted-foreground">{s}</span>
                   ))}
                 </div>
@@ -91,12 +91,12 @@ function DetailPage() {
             <Section title="About the role"><p className="text-muted-foreground leading-relaxed">{it.about}</p></Section>
             <Section title="What you'll do">
               <ul className="space-y-2">
-                {it.responsibilities.map((r) => <li key={r} className="flex gap-3 text-muted-foreground"><span className="mt-2 size-1.5 flex-shrink-0 rounded-full bg-primary" />{r}</li>)}
+                {it.responsibilities.map((r: string) => <li key={r} className="flex gap-3 text-muted-foreground"><span className="mt-2 size-1.5 flex-shrink-0 rounded-full bg-primary" />{r}</li>)}
               </ul>
             </Section>
             <Section title="Who we're looking for">
               <ul className="space-y-2">
-                {it.requirements.map((r) => <li key={r} className="flex gap-3 text-muted-foreground"><span className="mt-2 size-1.5 flex-shrink-0 rounded-full bg-primary" />{r}</li>)}
+                {it.requirements.map((r: string) => <li key={r} className="flex gap-3 text-muted-foreground"><span className="mt-2 size-1.5 flex-shrink-0 rounded-full bg-primary" />{r}</li>)}
               </ul>
             </Section>
           </div>
