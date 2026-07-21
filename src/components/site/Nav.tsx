@@ -47,11 +47,11 @@ export function Nav() {
       <div className={`mx-auto flex max-w-7xl items-center justify-between px-6 gap-4 transition-all duration-300 ${scrolled ? "h-14" : "h-16"}`}>
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2.5 shrink-0 z-50">
-          <div className="grid size-9 place-items-center rounded-xl bg-gradient-to-tr from-primary to-accent font-mono text-sm font-bold text-primary-foreground shadow-md shadow-primary/20">
+          <div className="grid size-9 place-items-center rounded-full bg-gradient-to-tr from-violet-600 via-indigo-600 to-fuchsia-500 font-mono text-sm font-bold text-white shadow-md shadow-indigo-500/20">
             <Sparkles className="size-4.5 text-white" />
           </div>
           <span className="text-xl font-extrabold tracking-tight whitespace-nowrap">
-            SkillSpark<span className="text-primary font-semibold">Hub</span>
+            SkillSpark<span className="text-primary font-bold">Hub</span>
           </span>
         </Link>
         

@@ -6,8 +6,11 @@ import { interviewQuestions } from "@/lib/mock-data";
 export const Route = createFileRoute("/practice")({
   head: () => ({
     meta: [
-      { title: "Practice AI interviews — InternHub" },
-      { name: "description", content: "Free, unlimited AI mock interviews for any role. Get rubric feedback in minutes." },
+      { title: "Practice AI interviews — SkillSparkHub" },
+      {
+        name: "description",
+        content: "Practice AI mock screening interviews with real-time feedback and category rubric scores.",
+      },
     ],
   }),
   component: Practice,

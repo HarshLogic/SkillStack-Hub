@@ -28,11 +28,11 @@ export function Footer() {
           <div className="max-w-sm flex flex-col items-start justify-between">
             <div>
               <div className="flex items-center gap-2.5">
-                <div className="grid size-8 place-items-center rounded-lg bg-gradient-to-tr from-primary to-accent font-mono text-xs font-bold text-primary-foreground shadow-sm">
-                  <Sparkles className="size-4 text-white" />
+                <div className="grid size-9 place-items-center rounded-full bg-gradient-to-tr from-violet-600 via-indigo-600 to-fuchsia-500 font-mono text-xs font-bold text-white shadow-md shadow-indigo-500/20">
+                  <Sparkles className="size-4.5 text-white" />
                 </div>
-                <span className="text-lg font-bold tracking-tight">
-                  SkillSpark<span className="text-primary font-semibold">Hub</span>
+                <span className="text-xl font-extrabold tracking-tight">
+                  SkillSpark<span className="text-primary font-bold">Hub</span>
                 </span>
               </div>
               <p className="mt-4 text-[14px] leading-relaxed text-muted-foreground">
@@ -144,7 +144,7 @@ export function Footer() {
             <Link to="/" className="hover:text-foreground transition-colors">Terms of Service</Link>
           </div>
           <p className="flex items-center gap-1 shrink-0">
-            Made with ❤️ in India · Enhanced by Antigravity AI ⚡
+            Made with ❤️ in India
           </p>
         </div>
       </div>
