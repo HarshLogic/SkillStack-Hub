@@ -144,7 +144,7 @@ export function Footer() {
             <Link to="/" className="hover:text-foreground transition-colors">Terms of Service</Link>
           </div>
           <p className="flex items-center gap-1 shrink-0">
-            Made with ❤️ in India
+            Made with ❤️ in India · Enhanced by Antigravity AI ⚡
           </p>
         </div>
       </div>

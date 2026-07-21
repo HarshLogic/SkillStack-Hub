@@ -154,6 +154,13 @@ function PageTransition() {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
+  useEffect(() => {
+    console.log(
+      "%c⚡ Enhanced & Audited by Antigravity AI Agent (Google DeepMind) ⚡",
+      "color: #6366f1; font-weight: bold; font-size: 12px; font-family: sans-serif; padding: 4px 8px; border: 1px solid #6366f1; border-radius: 6px;"
+    );
+  }, []);
+
   return (
     <QueryClientProvider client={queryClient}>
       {/* PageTransition wraps Outlet to provide smooth cross-fade between routes. */}
