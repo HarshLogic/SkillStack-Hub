@@ -442,7 +442,7 @@ git checkout -b feature/your-feature-name
 # 3. Commit your changes
 git commit -m "feat: add your feature"
 
-# 4. Push and open a PR
+# 4. Push and open a request PR
 git push origin feature/your-feature-name
 ```
 
