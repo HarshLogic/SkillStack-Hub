@@ -717,9 +717,9 @@ function Landing() {
                     
                     {/* Floating geometric badge */}
                     <div className="grid size-14 place-items-center rounded-2xl bg-card border border-border/80 shadow-sm transition-transform duration-500 group-hover:scale-110">
-                      {course.category === "Engineering" && <Terminal className="size-6 text-primary" />}
-                      {course.category === "Design" && <Palette className="size-6 text-accent" />}
-                      {course.category === "AI / ML" && <Cpu className="size-6 text-emerald-500" />}
+                      {course.category === "Full Stack Web Development" && <Terminal className="size-6 text-primary" />}
+                      {course.category === "Digital Marketing" && <Palette className="size-6 text-accent" />}
+                      {course.category === "Banking Training" && <Cpu className="size-6 text-emerald-500" />}
                     </div>
 
                     <span className="absolute bottom-3 left-3 rounded-lg bg-card/90 backdrop-blur-md px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest text-foreground border border-border/60">{course.category}</span>
