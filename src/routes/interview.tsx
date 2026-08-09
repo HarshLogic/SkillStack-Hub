@@ -21,13 +21,14 @@ import {
   Home,
   MessageSquare,
   X,
+  ChevronDown,
 } from "lucide-react";
 import { MagneticButton } from "@/components/site/MagneticButton";
 
 export const Route = createFileRoute("/interview")({
   head: () => ({
     meta: [
-      { title: "AI Interview Screening — SkillSparkHub" },
+      { title: "AI Interview Screening — SANKALP" },
       {
         name: "description",
         content:
@@ -827,3 +828,5 @@ export function InterviewPage() {
     </div>
   );
 }
+
+

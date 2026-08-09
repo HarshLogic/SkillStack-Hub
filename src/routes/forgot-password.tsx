@@ -6,8 +6,8 @@ import { Mail, ArrowLeft, CheckCircle2, Sparkles } from "lucide-react";
 export const Route = createFileRoute("/forgot-password")({
   head: () => ({
     meta: [
-      { title: "Forgot Password — SkillSparkHub" },
-      { name: "description", content: "Reset your SkillSparkHub account password." },
+      { title: "Forgot Password — SANKALP" },
+      { name: "description", content: "Reset your SANKALP account password." },
     ],
   }),
   component: ForgotPasswordPage,
@@ -36,12 +36,10 @@ function ForgotPasswordPage() {
   return (
     <div className="min-h-screen bg-background flex flex-col justify-between">
       {/* Decorative top header / logo */}
-      <div className="mx-auto max-w-7xl w-full px-6 py-6 flex items-center justify-between">
+      <div className="mx-auto max-w-[1440px] w-full px-4 sm:px-6 md:px-8 lg:px-10 py-6 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2.5">
-          <div className="grid size-9 place-items-center rounded-xl bg-primary shadow-lg shadow-primary/20">
-            <Sparkles className="size-5 text-white" />
-          </div>
-          <span className="text-lg font-extrabold text-foreground tracking-tight">SkillSparkHub</span>
+          <img src="/sankalp-logo.png" alt="SANKALP" className="h-10 w-10 object-contain" />
+          <span className="text-lg font-extrabold text-foreground tracking-tight">SANKALP</span>
         </Link>
         <Link to="/login" className="flex items-center gap-1.5 text-xs font-bold text-muted-foreground hover:text-foreground transition-colors">
           <ArrowLeft className="size-3.5" /> Back to Login
@@ -139,7 +137,7 @@ function ForgotPasswordPage() {
 
                   <div className="mt-6 rounded-xl bg-secondary/30 p-4 border border-border/50 text-xs text-muted-foreground text-left space-y-1">
                     <p className="font-bold text-foreground">Next steps:</p>
-                    <p>1. Open the email message from SkillSparkHub.</p>
+                    <p>1. Open the email message from SANKALP.</p>
                     <p>2. Click the link in the message to set a new password.</p>
                     <p className="text-[11px] mt-1 pt-1 border-t border-border/50">
                       Didn't get the email? Check your spam folder or try again in a few minutes.
@@ -160,8 +158,10 @@ function ForgotPasswordPage() {
       </div>
 
       <div className="py-6 text-center text-xs text-muted-foreground">
-        © 2026 SkillSparkHub. All rights reserved.
+        © 2026 SANKALP. All rights reserved.
       </div>
     </div>
   );
 }
+
+

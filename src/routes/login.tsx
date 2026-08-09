@@ -16,8 +16,8 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/login")({
   head: () => ({
     meta: [
-      { title: "Log in — SkillSparkHub" },
-      { name: "description", content: "Log in to SkillSparkHub to track applications, practice AI interviews, and accelerate your career." },
+      { title: "Log in — SANKALP" },
+      { name: "description", content: "Log in to SANKALP to track applications, practice AI interviews, and accelerate your career." },
     ],
   }),
   component: LoginPage,
@@ -87,10 +87,8 @@ function BrandPanel() {
       {/* Logo */}
       <div className="relative z-10">
         <div className="flex items-center gap-2.5">
-          <div className="grid size-9 place-items-center rounded-xl bg-primary shadow-lg shadow-primary/40">
-            <Sparkles className="size-5 text-white" />
-          </div>
-          <span className="text-lg font-extrabold text-white tracking-tight">SkillSparkHub</span>
+          <img src="/sankalp-logo.png" alt="SANKALP" className="h-10 w-10 object-contain" />
+          <span className="text-lg font-extrabold text-white tracking-tight">SANKALP</span>
         </div>
       </div>
 
@@ -208,10 +206,8 @@ function LoginPage() {
         >
           {/* Mobile logo */}
           <div className="flex items-center gap-2 mb-8 lg:hidden">
-            <div className="grid size-8 place-items-center rounded-lg bg-primary">
-              <Sparkles className="size-4 text-white" />
-            </div>
-            <span className="font-extrabold tracking-tight">SkillSparkHub</span>
+            <img src="/sankalp-logo.png" alt="SANKALP" className="h-8 w-8 object-contain" />
+            <span className="font-extrabold tracking-tight">SANKALP</span>
           </div>
 
           <h1 className="text-2xl font-extrabold tracking-tight">Welcome back</h1>
@@ -331,7 +327,7 @@ function LoginPage() {
           </AnimatePresence>
 
           <p className="mt-6 text-center text-xs text-muted-foreground">
-            New to SkillSparkHub?{" "}
+            New to SANKALP?{" "}
             <Link to="/signup" className="font-bold text-primary hover:underline">
               Create a free account
             </Link>
@@ -341,3 +337,5 @@ function LoginPage() {
     </div>
   );
 }
+
+

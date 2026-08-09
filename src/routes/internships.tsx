@@ -23,7 +23,7 @@ import { MagneticButton } from "@/components/site/MagneticButton";
 export const Route = createFileRoute("/internships")({
   head: () => ({
     meta: [
-      { title: "Browse Internships — SkillSparkHub" },
+      { title: "Browse Internships — SANKALP" },
       {
         name: "description",
         content:
@@ -450,7 +450,7 @@ function ListingsPage() {
       <Nav />
 
       {/* Listings Page Container */}
-      <div className="mx-auto max-w-7xl px-6 py-24">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 py-24">
         {/* Page Header */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
@@ -761,3 +761,5 @@ function ListingsPage() {
     </div>
   );
 }
+
+

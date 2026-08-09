@@ -18,7 +18,7 @@ import {
 export const Route = createFileRoute("/pricing")({
   head: () => ({
     meta: [
-      { title: "Pricing — SkillSparkHub for Employers" },
+      { title: "Pricing — SANKALP for Employers" },
       {
         name: "description",
         content:
@@ -550,3 +550,5 @@ function PricingPage() {
     </div>
   );
 }
+
+

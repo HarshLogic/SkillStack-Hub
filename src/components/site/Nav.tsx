@@ -1,13 +1,28 @@
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { motion, AnimatePresence } from "framer-motion";
-import { Sun, Moon, Sparkles, Search, Menu, X } from "lucide-react";
+import { Sun, Moon, Sparkles, Search, Menu, X, ChevronDown } from "lucide-react";
 import { MagneticButton } from "@/components/site/MagneticButton";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 export function Nav() {
   const [theme, setTheme] = useState<"light" | "dark">("light");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+
+  const scrollToFooter = () => {
+    const footerEl = document.getElementById("footer");
+    if (footerEl) {
+      footerEl.scrollIntoView({ behavior: "smooth" });
+    } else {
+      window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+    }
+  };
 
   useEffect(() => {
     const isDark = document.documentElement.classList.contains("dark");
@@ -44,60 +59,85 @@ export function Nav() {
           : "border-b border-border/40 bg-background/90 backdrop-blur-xl"
       }`}
     >
-      <div className={`mx-auto flex max-w-7xl items-center justify-between px-6 gap-4 transition-all duration-300 ${scrolled ? "h-14" : "h-16"}`}>
+      <div className={`mx-auto flex max-w-[1440px] items-center justify-between px-4 sm:px-6 md:px-8 gap-3 lg:gap-6 transition-all duration-300 ${scrolled ? "h-14" : "h-16"}`}>
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2.5 shrink-0 z-50">
-          <div className="grid size-9 place-items-center rounded-full bg-gradient-to-tr from-violet-600 via-indigo-600 to-fuchsia-500 font-mono text-sm font-bold text-white shadow-md shadow-indigo-500/20">
-            <Sparkles className="size-4.5 text-white" />
-          </div>
-          <span className="text-xl font-extrabold tracking-tight whitespace-nowrap">
-            SkillSpark<span className="text-primary font-bold">Hub</span>
+          <img src="/sankalp-logo.png" alt="SANKALP" className="h-9 w-9 md:h-10 md:w-10 object-contain" />
+          <span className="text-lg md:text-xl font-extrabold tracking-tight whitespace-nowrap text-primary">
+            SANKALP
           </span>
         </Link>
         
         {/* Desktop Nav Links */}
-        <div className="hidden items-center gap-5 lg:flex xl:gap-8 shrink-0">
+        <div className="hidden items-center gap-3 lg:flex lg:gap-4 xl:gap-6 shrink-0">
+          <DropdownMenu>
+            <DropdownMenuTrigger className="group flex items-center gap-1 text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground focus:outline-none cursor-pointer data-[state=open]:text-primary whitespace-nowrap">
+              <span>About Us</span>
+              <ChevronDown className="size-3.5 transition-transform duration-200 group-data-[state=open]:rotate-180" />
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="start" className="w-64 p-2 shadow-xl border-border/60 bg-popover/95 backdrop-blur-md">
+              <DropdownMenuItem onClick={scrollToFooter} className="cursor-pointer py-2.5 px-3 text-sm font-semibold hover:text-primary">
+                About us
+              </DropdownMenuItem>
+              <DropdownMenuItem onClick={scrollToFooter} className="cursor-pointer py-2.5 px-3 text-sm text-muted-foreground hover:text-foreground">
+                Why SANKALP
+              </DropdownMenuItem>
+              <DropdownMenuItem onClick={scrollToFooter} className="cursor-pointer py-2.5 px-3 text-sm text-muted-foreground hover:text-foreground">
+                Bridging the industry skill gap
+              </DropdownMenuItem>
+              <DropdownMenuItem onClick={scrollToFooter} className="cursor-pointer py-2.5 px-3 text-sm text-muted-foreground hover:text-foreground">
+                What do you get?
+              </DropdownMenuItem>
+              <DropdownMenuItem onClick={scrollToFooter} className="cursor-pointer py-2.5 px-3 text-sm text-muted-foreground hover:text-foreground">
+                Who is this for?
+              </DropdownMenuItem>
+              <DropdownMenuItem onClick={scrollToFooter} className="cursor-pointer py-2.5 px-3 text-sm text-muted-foreground hover:text-foreground">
+                What can you learn?
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
+
           <Link 
             to="/internships" 
-            className="text-[15px] xl:text-[16px] font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
+            className="text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
             activeProps={{ className: "text-primary!" }}
           >
             Find Internships
           </Link>
           <Link 
             to="/courses" 
-            className="text-[15px] xl:text-[16px] font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
+            className="text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
             activeProps={{ className: "text-primary!" }}
           >
             Courses
           </Link>
           <Link 
             to="/practice" 
-            className="relative inline-flex items-center gap-2 text-[15px] xl:text-[16px] font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
+            className="relative inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
             activeProps={{ className: "text-primary!" }}
           >
             Practice Interviews
-            <span className="inline-flex items-center rounded-full bg-primary px-1.5 py-0.5 text-[9px] font-extrabold uppercase tracking-wider text-primary-foreground leading-none shrink-0">
+            <span className="inline-flex items-center rounded-full bg-primary px-1.5 py-0.5 text-[8px] font-extrabold uppercase tracking-wider text-primary-foreground leading-none shrink-0">
               NEW
             </span>
           </Link>
           <Link 
             to="/employer" 
-            className="text-[15px] xl:text-[16px] font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
+            className="text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
             activeProps={{ className: "text-primary!" }}
           >
             For Employers
           </Link>
           <Link 
             to="/pricing" 
-            className="text-[15px] xl:text-[16px] font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
+            className="text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
             activeProps={{ className: "text-primary!" }}
           >
             Pricing
           </Link>
           <Link 
             to="/dashboard" 
-            className="text-[15px] xl:text-[16px] font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
+            className="text-sm font-semibold text-muted-foreground transition-colors hover:text-foreground whitespace-nowrap" 
             activeProps={{ className: "text-primary!" }}
           >
             Dashboard
@@ -193,6 +233,15 @@ export function Nav() {
                 </kbd>
               </button>
 
+              <button 
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  scrollToFooter();
+                }}
+                className="text-left text-base font-semibold text-muted-foreground py-1 transition-colors hover:text-foreground cursor-pointer"
+              >
+                About Us
+              </button>
               <Link 
                 to="/internships" 
                 onClick={() => setMobileMenuOpen(false)}
@@ -263,3 +312,5 @@ export function Nav() {
     </motion.nav>
   );
 }
+
+

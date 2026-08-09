@@ -21,14 +21,30 @@ import {
   Video,
   Award,
   Home,
+  X,
 } from "lucide-react";
 import { toast } from "sonner";
 import { MagneticButton } from "@/components/site/MagneticButton";
 
+function RubricBar({ label, value }: { label: string; value: number }) {
+  const pct = Math.min(100, Math.max(0, value * 10));
+  return (
+    <div className="space-y-1">
+      <div className="flex justify-between text-xs font-semibold">
+        <span className="text-muted-foreground">{label}</span>
+        <span className="font-mono text-primary">{value.toFixed(1)}/10</span>
+      </div>
+      <div className="h-2 w-full rounded-full bg-secondary overflow-hidden">
+        <div className="h-full bg-primary rounded-full transition-all duration-500" style={{ width: `${pct}%` }} />
+      </div>
+    </div>
+  );
+}
+
 export const Route = createFileRoute("/dashboard")({
   head: () => ({
     meta: [
-      { title: "Student Dashboard — SkillSparkHub" },
+      { title: "Student Dashboard — SANKALP" },
       {
         name: "description",
         content: "Track your active applications, review past practice scores, and manage your profile completeness.",
@@ -271,7 +287,7 @@ function DashboardPage() {
         <Nav />
 
         {/* Dashboard Main layout container */}
-        <div className="mx-auto max-w-7xl px-6 py-12">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 py-12">
           {/* Header Row */}
           <div className="border-b border-border/40 pb-6 flex flex-wrap items-end justify-between gap-6">
             <div>
@@ -842,3 +858,5 @@ function DashboardPage() {
     </div>
   );
 }
+
+

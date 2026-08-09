@@ -81,14 +81,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "SkillSparkHub — India's AI-screened internship marketplace" },
-      { name: "description", content: "Find internships at India's top startups and prove your skills with free AI mock interviews. Recruiters see advisory AI scorecards — humans always decide." },
-      { name: "author", content: "SkillSparkHub" },
-      { property: "og:title", content: "SkillSparkHub — India's AI-screened internship marketplace" },
+      { title: "SANKALP Group — India's Career Platform" },
+      { name: "description", content: "Find internships at India's top startups and prove your skills with free AI mock interviews. SANKALP — Give Wings to Dreams." },
+      { name: "author", content: "SANKALP Training and Entrepreneurship Projects Pvt. Ltd." },
+      { property: "og:title", content: "SANKALP Group — India's Career Platform" },
       { property: "og:description", content: "Find internships and prep with free AI mock interviews. Advisory AI scorecards for recruiters, always human-reviewed." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@SkillSparkHub" },
+      { name: "twitter:site", content: "@SankalpGroup" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -170,3 +170,5 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
+
+

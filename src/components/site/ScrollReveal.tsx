@@ -35,3 +35,5 @@ export function ScrollReveal({ children, delay = 0, direction = "up", duration =
     </motion.div>
   );
 }
+
+

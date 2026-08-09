@@ -21,7 +21,7 @@ import {
 export const Route = createFileRoute("/courses")({
   head: () => ({
     meta: [
-      { title: "Explore Premium Courses — SkillSpark Hub" },
+      { title: "Explore Premium Courses — SANKALP Group" },
       { name: "description", content: "Accelerate your career with premium, industry-vetted certification courses. Learn from experts, build real-world projects, and get placement ready." },
     ],
   }),
@@ -64,7 +64,7 @@ function Courses() {
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,var(--color-primary-soft)_0%,transparent_70%)] opacity-70" />
         <div className="absolute top-20 right-10 -z-10 size-[320px] rounded-full bg-accent/5 blur-3xl" />
         
-        <div className="mx-auto max-w-7xl px-6 text-center">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 text-center">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
@@ -95,7 +95,7 @@ function Courses() {
       </section>
 
       {/* Catalog & Filtering Section */}
-      <section className="mx-auto w-full max-w-7xl flex-grow px-6 py-12">
+      <section className="mx-auto w-full max-w-[1440px] flex-grow px-4 sm:px-6 md:px-8 lg:px-10 py-12">
         <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between border-b border-border/40 pb-8 mb-10">
           {/* Category Tabs */}
           <div className="flex flex-wrap gap-2">
@@ -418,3 +418,5 @@ function Courses() {
     </div>
   );
 }
+
+

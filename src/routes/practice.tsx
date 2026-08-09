@@ -6,7 +6,7 @@ import { interviewQuestions } from "@/lib/mock-data";
 export const Route = createFileRoute("/practice")({
   head: () => ({
     meta: [
-      { title: "Practice AI interviews — SkillSparkHub" },
+      { title: "Practice AI interviews — SANKALP" },
       {
         name: "description",
         content: "Practice AI mock screening interviews with real-time feedback and category rubric scores.",
@@ -61,3 +61,5 @@ function Practice() {
     </div>
   );
 }
+
+

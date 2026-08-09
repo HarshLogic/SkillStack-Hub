@@ -18,8 +18,8 @@ import { toast } from "sonner";
 export const Route = createFileRoute("/signup")({
   head: () => ({
     meta: [
-      { title: "Sign up — SkillSparkHub" },
-      { name: "description", content: "Create your SkillSparkHub account and start your internship journey today." },
+      { title: "Sign up — SANKALP" },
+      { name: "description", content: "Create your SANKALP account and start your internship journey today." },
     ],
   }),
   component: SignupPage,
@@ -68,10 +68,8 @@ function BrandPanel() {
       </div>
 
       <div className="relative z-10 flex items-center gap-2.5">
-        <div className="grid size-9 place-items-center rounded-xl bg-primary shadow-lg shadow-primary/40">
-          <Sparkles className="size-5 text-white" />
-        </div>
-        <span className="text-lg font-extrabold text-white">SkillSparkHub</span>
+        <img src="/sankalp-logo.png" alt="SANKALP" className="h-10 w-10 object-contain" />
+        <span className="text-lg font-extrabold text-white">SANKALP</span>
       </div>
 
       <div className="relative z-10 space-y-8">
@@ -241,7 +239,7 @@ function SignupPage() {
   const [password, setPassword] = useState("");
   const [confirmPw, setConfirmPw] = useState("");
   const [terms, setTerms] = useState(false);
-  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [errors, setErrors] = useState<Record<string, string | undefined>>({});
 
   const handleCollegeInput = (v: string) => {
     setCollege(v);
@@ -296,10 +294,8 @@ function SignupPage() {
         >
           {/* Mobile logo */}
           <div className="flex items-center gap-2 mb-8 lg:hidden">
-            <div className="grid size-8 place-items-center rounded-lg bg-primary">
-              <Sparkles className="size-4 text-white" />
-            </div>
-            <span className="font-extrabold tracking-tight">SkillSparkHub</span>
+            <img src="/sankalp-logo.png" alt="SANKALP" className="h-8 w-8 object-contain" />
+            <span className="font-extrabold tracking-tight">SANKALP</span>
           </div>
 
           <AnimatePresence mode="wait">
@@ -532,3 +528,5 @@ function SignupPage() {
     </div>
   );
 }
+
+

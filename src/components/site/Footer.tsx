@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Sparkles, Github, Twitter, Linkedin, Mail } from "lucide-react";
+import { Sparkles, Github, Twitter, Linkedin, Mail, Phone, User, MapPin } from "lucide-react";
 import { toast } from "sonner";
 import { MagneticButton } from "@/components/site/MagneticButton";
 
@@ -21,26 +21,27 @@ export function Footer() {
   };
 
   return (
-    <footer className="border-t border-border/40 bg-card/60 py-16 transition-colors duration-300">
-      <div className="mx-auto max-w-7xl px-6">
-        <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1.5fr] border-b border-border/40 pb-12">
+    <footer id="footer" className="border-t border-border/40 bg-card/60 py-16 transition-colors duration-300">
+      <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10">
+        <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr_1fr_1.1fr_1.4fr] border-b border-border/40 pb-12">
           {/* Logo & Brand Info */}
           <div className="max-w-sm flex flex-col items-start justify-between">
             <div>
               <div className="flex items-center gap-2.5">
-                <div className="grid size-9 place-items-center rounded-full bg-gradient-to-tr from-violet-600 via-indigo-600 to-fuchsia-500 font-mono text-xs font-bold text-white shadow-md shadow-indigo-500/20">
-                  <Sparkles className="size-4.5 text-white" />
+                <img src="/sankalp-logo.png" alt="SANKALP" className="h-10 w-10 object-contain" />
+                <div>
+                  <span className="text-xl font-extrabold tracking-tight text-primary">
+                    SANKALP
+                  </span>
+                  <p className="text-[10px] text-muted-foreground leading-tight">Training & Entrepreneurship Projects Pvt. Ltd.</p>
                 </div>
-                <span className="text-xl font-extrabold tracking-tight">
-                  SkillSpark<span className="text-primary font-bold">Hub</span>
-                </span>
               </div>
               <p className="mt-4 text-[14px] leading-relaxed text-muted-foreground">
-                Skill-first career preparation and placement marketplace for India's most ambitious tech talent and startups.
+                <em>'Give Wings to Dreams'</em> — Skill-first career preparation and placement for India's most ambitious tech talent and startups.
               </p>
             </div>
             {/* Social Links with Hover Transition */}
-            <div className="mt-6 flex gap-4">
+            <div className="mt-6 flex gap-3">
               <a
                 href="https://github.com"
                 target="_blank"
@@ -48,7 +49,7 @@ export function Footer() {
                 className="group p-2 rounded-xl bg-secondary/50 border border-border/60 text-muted-foreground hover:text-foreground hover:bg-[#24292e]/10 dark:hover:bg-[#24292e]/30 transition-all duration-300"
                 aria-label="GitHub"
               >
-                <Github className="size-4.5 group-hover:scale-110 transition-transform" />
+                <Github className="size-4 group-hover:scale-110 transition-transform" />
               </a>
               <a
                 href="https://twitter.com"
@@ -57,7 +58,7 @@ export function Footer() {
                 className="group p-2 rounded-xl bg-secondary/50 border border-border/60 text-muted-foreground hover:text-[#1da1f2] hover:bg-[#1da1f2]/10 transition-all duration-300"
                 aria-label="Twitter"
               >
-                <Twitter className="size-4.5 group-hover:scale-110 transition-transform" />
+                <Twitter className="size-4 group-hover:scale-110 transition-transform" />
               </a>
               <a
                 href="https://linkedin.com"
@@ -66,7 +67,7 @@ export function Footer() {
                 className="group p-2 rounded-xl bg-secondary/50 border border-border/60 text-muted-foreground hover:text-[#0077b5] hover:bg-[#0077b5]/10 transition-all duration-300"
                 aria-label="LinkedIn"
               >
-                <Linkedin className="size-4.5 group-hover:scale-110 transition-transform" />
+                <Linkedin className="size-4 group-hover:scale-110 transition-transform" />
               </a>
             </div>
           </div>
@@ -82,16 +83,40 @@ export function Footer() {
             ]} 
           />
 
-          {/* For Students links */}
-          <FooterCol 
-            title="For Students" 
-            links={[
-              ["Student Dashboard", "/dashboard"], 
-              ["AI Mock Interviewer", "/practice"], 
-              ["Certification Paths", "/courses"], 
-              ["Resume Feedback", "/"]
-            ]} 
-          />
+          {/* Contact Details Column */}
+          <div className="flex flex-col gap-3">
+            <h4 className="font-mono text-[11px] font-bold uppercase tracking-widest text-foreground">
+              Contact Us
+            </h4>
+            <div className="flex flex-col gap-2.5 text-[13px] text-muted-foreground mt-1">
+              <div className="flex items-center gap-2 font-semibold text-foreground">
+                <User className="size-3.5 text-primary shrink-0" />
+                <span>Sankalp</span>
+              </div>
+              <a 
+                href="mailto:skillprojects.bharat@gmail.com" 
+                className="flex items-center gap-2 hover:text-primary transition-colors break-all"
+              >
+                <Mail className="size-3.5 text-primary shrink-0" />
+                <span>skillprojects.bharat@gmail.com</span>
+              </a>
+              <a 
+                href="tel:+918219160633" 
+                className="flex items-center gap-2 hover:text-primary transition-colors"
+              >
+                <Phone className="size-3.5 text-primary shrink-0" />
+                <span>+91 821 916 0633</span>
+              </a>
+              <div className="flex flex-col gap-1 mt-1">
+                <p className="flex items-start gap-1.5">
+                  <MapPin className="size-3.5 text-primary shrink-0 mt-0.5" />
+                  <span className="leading-snug">
+                    KALA AMB • Gurugram • Jamshedpur • Bengaluru • Pune
+                  </span>
+                </p>
+              </div>
+            </div>
+          </div>
 
           {/* For Employers links */}
           <FooterCol 
@@ -139,7 +164,8 @@ export function Footer() {
         {/* Bottom Section */}
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-muted-foreground">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 justify-center sm:justify-start">
-            <span>© 2026 SkillSpark Hub Platform</span>
+            <span>© 2026 SANKALP Training and Entrepreneurship Projects Pvt. Ltd.</span>
+            <span className="text-foreground/90 font-medium">Created by <span className="font-bold text-primary">Sankalp</span></span>
             <Link to="/" className="hover:text-foreground transition-colors">Privacy Policy</Link>
             <Link to="/" className="hover:text-foreground transition-colors">Terms of Service</Link>
           </div>
@@ -164,3 +190,5 @@ function FooterCol({ title, links }: { title: string; links: [string, string][] 
     </div>
   );
 }
+
+
