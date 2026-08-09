@@ -8,6 +8,7 @@ import { ActivityTicker } from "@/components/site/ActivityTicker";
 import { ResumeScoreWidget } from "@/components/site/ResumeScoreWidget";
 import { MagneticButton } from "@/components/site/MagneticButton";
 import { Testimonials } from "@/components/site/Testimonials";
+import { SankalpProposalSection } from "@/components/site/SankalpProposalSection";
 import { internships, pipelineOrder, statusLabel, courses } from "@/lib/mock-data";
 import { toast } from "sonner";
 import {
@@ -31,6 +32,7 @@ import {
   Terminal,
   Palette,
   Cpu,
+  Building2,
 } from "lucide-react";
 
 export const Route = createFileRoute("/")({
@@ -221,7 +223,7 @@ function Landing() {
         <motion.div style={{ x: blob1X, y: blob1Y }} className="pointer-events-none absolute -top-40 right-0 size-[600px] rounded-full bg-primary/10 blur-3xl opacity-60" />
         <motion.div style={{ x: blob2X, y: blob2Y }} className="pointer-events-none absolute top-40 -left-40 size-[500px] rounded-full bg-accent/10 blur-3xl opacity-60" />
 
-        <div className="mx-auto grid max-w-7xl gap-16 px-6 lg:grid-cols-2 lg:items-center">
+        <div className="mx-auto grid max-w-[1440px] gap-12 lg:gap-16 px-4 sm:px-6 md:px-8 lg:px-10 lg:grid-cols-2 lg:items-center">
           <motion.div variants={{ hidden: {}, show: { transition: { staggerChildren: 0.09, delayChildren: 0.05 } } }} initial="hidden" animate="show">
             {/* Live badge */}
             <motion.div
@@ -380,7 +382,7 @@ function Landing() {
 
       {/* ─── HOW THE AI INTERVIEW WORKS — 3-step strip ─────────────────────── */}
       <section className="border-b border-border/40 bg-gradient-to-b from-secondary/5 to-transparent py-24">
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10">
           <ScrollReveal>
             <div className="mb-14 text-center">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/20 bg-primary/5 px-3.5 py-1.5 text-[12px] font-semibold text-primary">
@@ -450,7 +452,7 @@ function Landing() {
       </section>
 
       {/* ─── EMPLOYER PREVIEW DASHBOARD CARD ───────────────────────────────── */}
-      <section className="mx-auto max-w-7xl px-6 py-24 border-b border-border/40">
+      <section className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 py-24 border-b border-border/40">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           {/* Left — copy */}
           <ScrollReveal direction="left">
@@ -564,16 +566,19 @@ function Landing() {
       {/* ─── RESUME SCORE WIDGET ────────────────────────────────────────────── */}
       <ResumeScoreWidget />
 
+      {/* ─── SANKALP COE & PROPOSAL PDF SECTION ─────────────────────────────── */}
+      <SankalpProposalSection />
+
       {/* ─── STATS STRIP ───────────────────────────────────────────────────── */}
 
       <section className="border-y border-border/40 bg-secondary/10 py-5">
-        <div className="mx-auto max-w-7xl px-6">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10">
           <div className="flex flex-wrap justify-around gap-8">
             {[
-              { icon: Briefcase, label: "Internships live", value: 2491, suffix: "" },
-              { icon: Users, label: "Verified companies", value: 500, suffix: "+" },
-              { icon: BarChart3, label: "AI interviews done", value: 450000, suffix: "" },
-              { icon: TrendingUp, label: "Offer rate vs resume", value: 38, suffix: "% higher" },
+              { icon: Users, label: "Candidates Placed (8 Yrs)", value: 50000, suffix: "+" },
+              { icon: TrendingUp, label: "Placed Above ₹3 LPA", value: 3000, suffix: "+" },
+              { icon: Building2, label: "Skill Centres Nationwide", value: 35, suffix: "+" },
+              { icon: BarChart3, label: "IT & Data Placement Rate", value: 98, suffix: "%" },
             ].map(({ icon: Icon, label, value, suffix }) => (
               <ScrollReveal key={label} delay={0.05}>
                 <div className="flex items-center gap-3">
@@ -594,7 +599,7 @@ function Landing() {
       </section>
 
       {/* ─── HOW IT WORKS — BENTO GRID ─────────────────────────────────────── */}
-      <section className="mx-auto max-w-7xl px-6 pt-16 pb-24 border-b border-border/40">
+      <section className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 pt-16 pb-24 border-b border-border/40">
         <ScrollReveal>
           <span className="inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-xs font-semibold text-primary">
             <Sparkles className="size-3" /> Core Methodology
@@ -645,9 +650,9 @@ function Landing() {
             </TiltCard>
           </ScrollReveal>
 
-          {/* Wide bottom card spanning all 3 cols - Dark/Light Theme consistent */}
-          <ScrollReveal delay={0.2} direction="right" className="md:col-span-3">
-            <TiltCard className="rounded-2xl border border-border bg-card p-7 text-foreground hover:border-primary/40 hover:shadow-lg transition-all duration-300">
+          <div className="md:col-span-3">
+            <ScrollReveal delay={0.2} direction="right">
+              <TiltCard className="rounded-2xl border border-border bg-card p-7 text-foreground hover:border-primary/40 hover:shadow-lg transition-all duration-300">
               <div className="flex flex-wrap items-center justify-between gap-6">
                 <div>
                   <div className="grid size-10 place-items-center rounded-xl bg-primary/10">
@@ -667,6 +672,7 @@ function Landing() {
             </TiltCard>
           </ScrollReveal>
         </div>
+        </div>
       </section>
 
       {/* ─── TRUSTED BY — MARQUEE ──────────────────────────────────────────── */}
@@ -680,7 +686,7 @@ function Landing() {
       </section>
 
       {/* ─── TRENDING COURSES ──────────────────────────────────────────────── */}
-      <section className="mx-auto max-w-7xl px-6 py-24 border-b border-border/40">
+      <section className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 py-24 border-b border-border/40">
         <div className="mb-10 flex items-end justify-between border-b border-border/40 pb-6">
           <ScrollReveal>
             <span className="inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-xs font-semibold text-primary">
@@ -751,7 +757,7 @@ function Landing() {
       </section>
 
       {/* ─── FEATURED INTERNSHIPS ──────────────────────────────────────────── */}
-      <section className="mx-auto max-w-7xl px-6 py-24 border-b border-border/40">
+      <section className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 py-24 border-b border-border/40">
         <div className="mb-10 flex items-end justify-between border-b border-border/40 pb-6">
           <ScrollReveal>
             <span className="inline-flex items-center gap-1 rounded-full border border-primary/20 bg-primary/5 px-3 py-1 text-xs font-semibold text-primary">
@@ -795,7 +801,7 @@ function Landing() {
       </section>
 
       {/* ─── EMPLOYER CTA ──────────────────────────────────────────────────── */}
-      <section className="mx-auto max-w-7xl px-6 py-24">
+      <section className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 py-24">
         <ScrollReveal delay={0.05}>
           <div className="relative overflow-hidden rounded-3xl bg-foreground p-10 text-background md:p-16 shadow-2xl">
             <div className="absolute -right-32 -top-32 size-96 rounded-full bg-primary/30 blur-3xl opacity-60" />
@@ -850,3 +856,5 @@ function Landing() {
     </div>
   );
 }
+
+

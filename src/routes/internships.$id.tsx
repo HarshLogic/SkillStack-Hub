@@ -15,10 +15,10 @@ export const Route = createFileRoute("/internships/$id")({
   head: ({ loaderData }) => ({
     meta: loaderData
       ? [
-          { title: `${loaderData.it.role} at ${loaderData.it.company} — SkillSparkHub` },
+          { title: `${loaderData.it.role} at ${loaderData.it.company} — SANKALP` },
           { name: "description", content: loaderData.it.about },
         ]
-      : [{ title: "Internship — SkillSparkHub" }],
+      : [{ title: "Internship — SANKALP" }],
   }),
   notFoundComponent: () => (
     <div className="min-h-screen bg-background">
@@ -150,7 +150,7 @@ function DetailPage() {
             <aside className="space-y-4 md:sticky md:top-24 md:self-start">
               <div className="rounded-2xl border border-border bg-card p-5">
                 <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-muted-foreground">About {it.company}</p>
-                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">One of India's fastest-growing product companies. 500+ employees. Verified on SkillSparkHub.</p>
+                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">One of India's fastest-growing product companies. 500+ employees. Verified on SANKALP.</p>
                 <div className="mt-4 flex items-center gap-2 text-xs">
                   <span className="size-1.5 rounded-full bg-emerald-500" />
                   <span className="text-muted-foreground">Verified · replies within 3 days</span>
@@ -191,3 +191,5 @@ function Section({ title, children }: { title: string; children: React.ReactNode
     </section>
   );
 }
+
+

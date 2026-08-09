@@ -28,7 +28,7 @@ import { MagneticButton } from "@/components/site/MagneticButton";
 export const Route = createFileRoute("/profile")({
   head: () => ({
     meta: [
-      { title: "My Profile & Resume Builder — SkillSparkHub" },
+      { title: "My Profile & Resume Builder — SANKALP" },
       { name: "description", content: "Build your professional profile, showcase skills, and generate interactive resume templates in real-time." },
     ],
   }),
@@ -280,7 +280,7 @@ function ProfilePage() {
     <div className="min-h-screen bg-background text-foreground flex flex-col justify-between">
       <div>
         <Nav />
-        <div className="mx-auto max-w-7xl px-6 py-12">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 py-12">
           
           {/* Header */}
           <div className="border-b border-border/40 pb-6 flex flex-wrap items-center justify-between gap-4">
@@ -1308,3 +1308,5 @@ function ProfilePage() {
     </div>
   );
 }
+
+

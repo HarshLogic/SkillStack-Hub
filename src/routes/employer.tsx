@@ -29,7 +29,7 @@ import {
 export const Route = createFileRoute("/employer")({
   head: () => ({
     meta: [
-      { title: "Employer Dashboard — SkillSparkHub" },
+      { title: "Employer Dashboard — SANKALP" },
       {
         name: "description",
         content:
@@ -406,7 +406,7 @@ function EmployerPage() {
     <div className="min-h-screen bg-background text-foreground flex flex-col justify-between">
       <div>
         <Nav />
-        <div className="mx-auto max-w-7xl px-6 pt-10 pb-16">
+        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 pt-10 pb-16">
 
           {/* ── Header ── */}
           <div className="border-b border-border/40 pb-6 flex flex-wrap items-end justify-between gap-4">
@@ -750,3 +750,5 @@ function EmployerPage() {
     </div>
   );
 }
+
+

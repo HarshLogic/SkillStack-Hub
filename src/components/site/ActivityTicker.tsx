@@ -33,7 +33,7 @@ export function ActivityTicker() {
 
   return (
     <div className="relative z-10 w-full border-b border-border/40 bg-card py-3 select-none">
-      <div className="mx-auto flex max-w-7xl items-center gap-3 overflow-hidden px-6">
+      <div className="mx-auto flex max-w-[1440px] items-center gap-3 overflow-hidden px-4 sm:px-6 md:px-8 lg:px-10">
         {/* Pulsing live dot */}
         <div className="flex shrink-0 items-center gap-1.5">
           <span className="relative flex size-2">
@@ -83,3 +83,5 @@ export function ActivityTicker() {
     </div>
   );
 }
+
+

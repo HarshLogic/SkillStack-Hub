@@ -15,7 +15,7 @@ interface Testimonial {
 
 const TESTIMONIALS: Testimonial[] = [
   {
-    quote: "SkillSparkHub cut our time-to-first-interview by 75%. Instead of reading 400 resumes, we just invited the top 20 scorers from the AI Technical Screening. The signal-to-noise ratio is incredibly high.",
+    quote: "SANKALP cut our time-to-first-interview by 75%. Instead of reading 400 resumes, we just invited the top 20 scorers from the AI Technical Screening. The signal-to-noise ratio is incredibly high.",
     name: "Siddharth Sen",
     role: "VP of Engineering",
     company: "Razorpay",
@@ -80,7 +80,7 @@ export function Testimonials() {
   const current = TESTIMONIALS[index];
 
   return (
-    <section className="mx-auto max-w-7xl px-6 py-24 border-b border-border/40">
+    <section className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 py-24 border-b border-border/40">
       <ScrollReveal>
         <div className="text-center mb-12">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/20 bg-primary/5 px-3.5 py-1.5 text-[12px] font-semibold text-primary">
@@ -90,7 +90,7 @@ export function Testimonials() {
             Loved by builders. Trusted by teams.
           </h2>
           <p className="mt-2 text-[15px] text-muted-foreground">
-            See how SkillSparkHub is helping candidates showcase skills and teams hire faster.
+            See how SANKALP is helping candidates showcase skills and teams hire faster.
           </p>
         </div>
       </ScrollReveal>
@@ -181,3 +181,5 @@ export function Testimonials() {
     </section>
   );
 }
+
+

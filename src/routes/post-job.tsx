@@ -28,7 +28,7 @@ import {
 export const Route = createFileRoute("/post-job")({
   head: () => ({
     meta: [
-      { title: "Post a New Opportunity — SkillSparkHub" },
+      { title: "Post a New Opportunity — SANKALP" },
       { name: "description", content: "Post an internship or job, configure AI-powered screening interviews, and filter candidates automatically." },
     ],
   }),
@@ -48,12 +48,12 @@ const slideVariants = {
   center: {
     x: 0,
     opacity: 1,
-    transition: { duration: 0.35, ease: [0.16, 1, 0.3, 1] },
+    transition: { duration: 0.35, ease: [0.16, 1, 0.3, 1] as const },
   },
   exit: (dir: number) => ({
     x: dir < 0 ? 80 : -80,
     opacity: 0,
-    transition: { duration: 0.25, ease: [0.16, 1, 0.3, 1] },
+    transition: { duration: 0.25, ease: [0.16, 1, 0.3, 1] as const },
   }),
 };
 
@@ -1057,3 +1057,5 @@ function PostJobPage() {
     </div>
   );
 }
+
+

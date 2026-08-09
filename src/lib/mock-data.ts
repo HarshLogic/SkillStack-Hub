@@ -553,6 +553,83 @@ export type Course = {
 
 export const courses: Course[] = [
   {
+    id: "course-fullstack-nasscom",
+    title: "NASSCOM Accredited Full Stack Developer",
+    instructor: "SANKALP CoE IT Experts",
+    instructorTitle: "In Partnership with NASSCOM – FutureSkills Prime",
+    duration: "12 Weeks (Online + Campus Support)",
+    lessonsCount: 36,
+    level: "Intermediate",
+    rating: 4.98,
+    enrolled: 3000,
+    description: "Specialized high-end IT/software development training under SANKALP Group's Centre of Excellence. Master Client & Server Development (HTML, CSS, JavaScript, React, Node.js, Express, Django/Flask, MySQL, MongoDB, PostgreSQL) with 98% placement track record (Avg ₹8.5 LPA).",
+    category: "Engineering",
+    image: "/course-frontend.png",
+    price: "Govt Sponsored / Paid",
+    skills: ["React", "Node.js", "Express", "Python/Django", "MySQL", "MongoDB", "PostgreSQL"],
+    syllabus: [
+      "Client-side Development: HTML5, CSS3, JavaScript ES6+",
+      "Frontend Frameworks: React.js, Tailwind CSS & State Management",
+      "Backend Technologies: Node.js, Express.js, Django & Flask APIs",
+      "Database Systems: Relational (MySQL/PostgreSQL) & NoSQL (MongoDB)",
+      "Version Control (Git/GitHub) & Cloud Hosting Deployment",
+      "Mock/QT/Technical Test Preparation with Dedicated Experts",
+      "US-based Foundation Communication & Interpersonal Skill Module",
+      "Domestic Placement Drives & On-the-Job Training (OJT)"
+    ]
+  },
+  {
+    id: "course-digital-marketing-nasscom",
+    title: "NASSCOM Accredited Digital Marketer",
+    instructor: "SANKALP Marketing Strategists",
+    instructorTitle: "In Partnership with NASSCOM – FutureSkills Prime",
+    duration: "8 Weeks",
+    lessonsCount: 24,
+    level: "Beginner",
+    rating: 4.92,
+    enrolled: 1850,
+    description: "Industry-aligned digital marketing program covering search engine strategies, social media channels, brand awareness tactics, lead generation, and performance analytics. Average salary package ₹7.0 LPA for business analytics & marketing graduates.",
+    category: "Design",
+    image: "/course-design.png",
+    price: "Govt Sponsored / Paid",
+    skills: ["SEO & SEM", "Social Media Ads", "Content Strategy", "Google Analytics", "Lead Generation"],
+    syllabus: [
+      "Digital Marketing Landscape & Target Audience Profiling",
+      "Search Engine Optimization (SEO) & Keyword Strategy",
+      "Pay-Per-Click Advertising (PPC) & Google Search Ads",
+      "Social Media Marketing & Brand Building (Meta, LinkedIn, X)",
+      "Email Marketing & Lifecycle Campaign Automation",
+      "Web Analytics, Conversion Rate Optimization (CRO)",
+      "Content Strategy & Copywriting for High ROI",
+      "Placement Drive Matching with 500+ Hiring Partners"
+    ]
+  },
+  {
+    id: "course-banking-finance",
+    title: "Banking & Financial Management Certification",
+    instructor: "SANKALP Banking Advisory Panel",
+    instructorTitle: "Associated with HDFC Bank, ICICI Bank, Axis Bank, IDFC First Bank",
+    duration: "3 to 6 Months",
+    lessonsCount: 30,
+    level: "Beginner",
+    rating: 4.94,
+    enrolled: 2400,
+    description: "100% job-oriented domain training in Banking & Financial Services. Includes financial accounting, quantitative methods, international banking, risk management, and self-development communication program with 1-year post-placement support.",
+    category: "Engineering",
+    image: "/course-ai.png",
+    price: "OJT Included",
+    skills: ["Financial Accounting", "Quantitative Methods", "Banking Operations", "Customer Service", "Credit Analysis"],
+    syllabus: [
+      "Foundations of Financial Accounting & Quantitative Methods",
+      "Banking & Financial Services Operations",
+      "International Banking, Credit & Risk Management",
+      "Relationship Officer & Teller Operations Mastery",
+      "US-Based Foundation Communication Training",
+      "Organized Pre-Placement Drives & Mock Interviews",
+      "On-the-Job Training (OJT) with Partner Banks & NBFCs"
+    ]
+  },
+  {
     id: "course-fe",
     title: "AI-Powered Frontend Engineering",
     instructor: "Siddharth Ramachandran",

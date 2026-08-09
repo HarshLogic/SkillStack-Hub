@@ -115,7 +115,7 @@ export function ResumeScoreWidget() {
   };
 
   return (
-    <section className="mx-auto max-w-7xl px-6 py-24 border-b border-border/40">
+    <section className="mx-auto max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 py-24 border-b border-border/40">
       <div className="grid gap-14 lg:grid-cols-[1fr_440px] lg:items-center">
         {/* ── Left: copy ── */}
         <ScrollReveal direction="left">
@@ -341,3 +341,5 @@ export function ResumeScoreWidget() {
     </section>
   );
 }
+
+
