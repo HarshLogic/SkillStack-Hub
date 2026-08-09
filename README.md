@@ -161,9 +161,6 @@ git push origin main
 ---
 
 ## 📞 Contact & Support
-
-* **Organization**: SANKALP Training and Entrepreneurship Projects Pvt. Ltd.
-* **Lead Contact**: Sankalp
-* **Email**: [skillprojects.bharat@gmail.com](mailto:skillprojects.bharat@gmail.com)
-* **Phone**: +91 821 916 0633 | +91 981 713 2972
-* **Offices**: KALA AMB • Gurugram • Jamshedpur • Bengaluru • Pune
+* **Lead Contact**: Satyam Kumar Jha
+* **Email**: Jha876622@gmail.com
+* **Phone**: 8766224741
