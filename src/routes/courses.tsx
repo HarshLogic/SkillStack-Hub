@@ -52,7 +52,7 @@ function Courses() {
     });
   };
 
-  const categories = ["All", "Engineering", "Design", "AI / ML"];
+  const categories = ["All", "Engineering", "Web Development", "Digital Marketing"];
   const levels = ["All", "Beginner", "Intermediate", "Advanced"];
 
   return (
