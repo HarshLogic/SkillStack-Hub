@@ -34,6 +34,8 @@ function Courses() {
   const [activeCourse, setActiveCourse] = useState<Course | null>(null);
   const [enrolledCourses, setEnrolledCourses] = useState<string[]>([]);
 
+  const googleFormLink = import.meta.env.VITE_GOOGLE_FORM_LINK as string | undefined;
+
   // Filter logic
   const filteredCourses = courses.filter((course) => {
     const categoryMatch = selectedCategory === "All" || course.category === selectedCategory;
@@ -42,6 +44,13 @@ function Courses() {
   });
 
   const handleEnroll = (courseId: string, courseTitle: string) => {
+    if (!googleFormLink) {
+      toast.error("Enroll link is not configured.");
+      return;
+    }
+
+    window.open(googleFormLink, "_blank");
+
     if (enrolledCourses.includes(courseId)) {
       toast.info(`You are already enrolled in ${courseTitle}.`);
       return;
