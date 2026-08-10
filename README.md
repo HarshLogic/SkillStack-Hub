@@ -28,7 +28,7 @@
 
 | Layer | Technology | Description |
 |---|---|---|
-| **Framework** | React 18 + Vite | Lightning-fast HMR and production bundle optimization |
+| **Framework** | React18 + Vite | Lightning-fast HMR and production bundle optimization |
 | **Routing** | TanStack Router | File-based type-safe client-side and SSR routing |
 | **Styling** | Tailwind CSS v4 | Utility-first CSS with `@theme inline` design system tokens |
 | **Animations** | Framer Motion | Smooth 60fps micro-animations, layout transitions & parallax |
